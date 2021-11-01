@@ -1,12 +1,15 @@
 1. [Usage overview](#Usage-overview)
 1. [Advertising data class](#Advertising-data-class)
-    1. [Construct from byte array](#Construct-from-byte-array)
+    1. [Construct from byte array](#Construct-from-byte-array-advertising)
     1. [Advertising data class features](#Advertising-data-class-features)
-    1. [Using with Android](#Using-with-Android)
-1. Descriptor data class
-1. Characteristic data class
+1. [Descriptor data class](#Descriptor-data-class)
+    1. [Construct from byte array](#Construct-from-byte-array-descriptor)
+    1. [Construct from parameters](#Construct-from-parameters-descriptor)
+    1. [Descriptor data class features](#Descriptor-data-class-features)
+1. [Characteristic data class](#Characteristic-data-class)
 1. Constant defination
 1. Utility class
+1. [Using with Android](#Using-with-Android)
 
 # Usage overview
 It is a library that can generate data classes from Advertising, Descriptor, and Characteristic data (byte arrays).
@@ -22,7 +25,7 @@ Extended Inquiry Response (EIR), Advertising Data (AD), Scan Response Data (SRD)
 Controller Advertising Data (ACAD). 
 (Data Types used only in OOB are not supported.)
 
-## Construct from byte array
+## <a name="Construct-from-byte-array-advertising"/>Construct from byte array
 The constructor requires three arguments.
 The first argument is a byte array of the Advertising Data itself.
 The second argument is an offset that indicates the position of the target Advertising Data in the byte array; since Advertising Data often consists of multiple concatenated pieces of data, the offset specifies at which position the data is to be contrasted.
@@ -52,7 +55,28 @@ getCompanyName() Company name corresponding to the above ID
 
 The following methods are defined to retrieve information such as
 
-## Using with Android
+# Descriptor data class
+All types of Descriptors are supported.(from 16-bit UUID Numbers Document.pdf Revision Date: 2021-10-01)
+
+## <a name="Construct-from-byte-array-descriptor"/>Construct from byte array
+The constructor takes a byte array as an argument, and unlike the Advetising data class, it is not designed to handle continuous data, so it always reads data from the beginning of the byte array passed in.
+
+## <a name="Construct-from-parameters-descriptor"/>Construct from parameters
+The data class of a Descriptor may have a Constructor that corresponds to the parameters corresponding to the target Descriptor.
+
+For example, the data class of ValidRange defines a Constructor with two arguments: lowerInclusiveValue and upperInclusiveValue.
+
+## Descriptor data class features
+The Descriptor data class defines the getBytes() method. It generates the same data that is passed to the constructor with a byte array as argument. (It also works for instances created from constructors that take parameters as arguments.)
+
+You can also get the unique parameter information corresponding to each Descriptor.
+
+# Characteristic data class
+Out of a total of 326 Characteristic types, 169 have been implemented.
+
+It has the same functionality as the Descriptor data class.
+
+## <a name="Using-with-Android"/>Using with Android
 For use on Android, it is convenient to use a dedicated data class library that [implements the Parcerable interface](https://github.com/im97mori-github/AndroidBLEUtil/blob/master/advertising/src/main/java/org/im97mori/ble/advertising/ManufacturerSpecificDataAndroid.java). The child library also includes the ability to parse byte arrays handed over from Android's BLE function.
 
 See [https://github.com/im97mori-github/AndroidBLEUtil](https://github.com/im97mori-github/AndroidBLEUtil).
