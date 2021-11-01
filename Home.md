@@ -77,7 +77,8 @@ Out of a total of 326 Characteristic types, 169 have been implemented.
 It has the same functionality as the Descriptor data class.
 
 In some data classes with a similar data structure, some methods are grouped together in the Utility class.
-If you don't see the functionality you are looking for in the data class, try looking in the core package
+If you don't see the functionality you are looking for in the data class, try looking in the [core package](https://github.com/im97mori-github/JavaBLEUtil/tree/master/characteristic/core/src/main/java/org/im97mori/ble/characteristic/core).
+
 # Constant defination
 The values defined in the following specifications are defined as constants.
 
