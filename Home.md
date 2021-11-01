@@ -100,6 +100,6 @@ This class supports most of the formats defined in Format Types.pdf Revision Dat
 See [core utilities](https://github.com/im97mori-github/JavaBLEUtil/tree/master/core/utils/src/main/java/org/im97mori/ble) and [characteristic utilities](https://github.com/im97mori-github/JavaBLEUtil/tree/master/characteristic/core/src/main/java/org/im97mori/ble/characteristic/core) for other utilities.
 
 # <a name="Using-with-Android"/>Using with Android
-For use on Android, it is convenient to use a dedicated data class library that [implements the Parcerable interface](https://github.com/im97mori-github/AndroidBLEUtil/blob/master/advertising/src/main/java/org/im97mori/ble/advertising/ManufacturerSpecificDataAndroid.java). The child library also includes the ability to parse byte arrays handed over from Android's BLE function.
+In Android, there is a dedicated data class in [AndroidBLEUtil](https://github.com/im97mori-github/AndroidBLEUtil) that implements the [Parcelable](https://developer.android.com/reference/android/os/Parcelable) interface.
 
 See [https://github.com/im97mori-github/AndroidBLEUtil](https://github.com/im97mori-github/AndroidBLEUtil).
