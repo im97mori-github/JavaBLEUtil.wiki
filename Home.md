@@ -7,7 +7,7 @@
     1. [Construct from parameters](#Construct-from-parameters-descriptor)
     1. [Descriptor data class features](#Descriptor-data-class-features)
 1. [Characteristic data class](#Characteristic-data-class)
-1. Constant defination
+1. [Constant defination](#Constant-defination)
 1. Utility class
 1. [Using with Android](#Using-with-Android)
 
@@ -76,7 +76,20 @@ Out of a total of 326 Characteristic types, 169 have been implemented.
 
 It has the same functionality as the Descriptor data class.
 
-## <a name="Using-with-Android"/>Using with Android
+In some data classes with a similar data structure, some methods are grouped together in the Utility class.
+If you don't see the functionality you are looking for in the data class, try looking in the core package
+# Constant defination
+The values defined in the following specifications are defined as constants.
+
+* Appearance Values.pdf Revision Date: 2021­04­20
+* 16-bit UUID Numbers Document.pdf Revision Date: 2021-10-01
+* Generic Access Profile.pdf Revision Date: 2021-07-13
+* Core Specification v5.3 Vol 3 Part F 3.4.1 Revision Date: 2021-07-13
+* Supplement to the Bluetooth Core Specification v10 Part B 1.2 Revision Date: 2021-07-13
+* URI Scheme Name String Mapping.pdf Revision Date: 2021-05-14
+* https://www.bluetooth.com/specifications/assigned-numbers/company-identifiers/ at 2021-10-19
+
+# <a name="Using-with-Android"/>Using with Android
 For use on Android, it is convenient to use a dedicated data class library that [implements the Parcerable interface](https://github.com/im97mori-github/AndroidBLEUtil/blob/master/advertising/src/main/java/org/im97mori/ble/advertising/ManufacturerSpecificDataAndroid.java). The child library also includes the ability to parse byte arrays handed over from Android's BLE function.
 
 See [https://github.com/im97mori-github/AndroidBLEUtil](https://github.com/im97mori-github/AndroidBLEUtil).
