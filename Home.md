@@ -21,8 +21,7 @@ It is also possible to generate byte array data to be handled by BLE from the ge
 In addition, various constants and data conversion processes used when generating data classes and referencing data are also included in the library.
 
 # Advertising data class
-Extended Inquiry Response (EIR), Advertising Data (AD), Scan Response Data (SRD), and Additional Response Data (SRD) as described in Supplement to the Bluetooth Core Specification Revision: v10. ), and Additional 
-Controller Advertising Data (ACAD). 
+Extended Inquiry Response (EIR), Advertising Data (AD), Scan Response Data (SRD), and Additional Response Data (ACAD) as described in Supplement to the Bluetooth Core Specification Revision: v10. ). 
 (Data Types used only in OOB are not supported.)
 
 ## <a name="Construct-from-byte-array-advertising"/>Construct from byte array
