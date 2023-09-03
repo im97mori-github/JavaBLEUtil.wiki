@@ -22,7 +22,6 @@ In addition, various constants and data conversion processes used when generatin
 
 # Advertising data class
 Extended Inquiry Response (EIR), Advertising Data (AD), Scan Response Data (SRD), and Additional Response Data (ACAD) as described in Supplement to the Bluetooth Core Specification Revision: v10. ). 
-(Data Types used only in OOB are not supported.)
 
 ## <a name="Construct-from-byte-array-advertising"/>Construct from byte array
 The constructor requires three arguments.
